@@ -23,7 +23,7 @@ on:
         description: "Runner label or ARC scale set name to run on"
         required: false
         type: string
-        default: self-hosted
+        default: ubuntu-latest
     secrets:
       botToken:
         required: true
